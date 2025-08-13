@@ -1,0 +1,77 @@
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+html,body{
+    height:100%;
+    width:100%;
+    font-family:'Roboto' sans-serif;
+    margin:0;
+    padding:0;
+}
+header{
+    position: sticky;
+    top: 0;
+    backgroud:white;
+    height: 66px;
+    box-shadow: rgba(0,0,0,0.15) 1.95px 1.95px 2.6px; 
+}
+
+.left img{
+    width: 32px;
+    height: 23px;
+}
+.container{
+   
+    padding: 0 10vw;
+    margin: auto;
+}
+nav{
+    font-size: 12px;
+    padding-top: 14px;
+}
+nav ul li{
+    list-style: none;
+    padding:0 12px;
+}
+.section1{
+    background:#e7e4e4;
+    height:122vh;
+}
+.search{
+    width: 28.5vw;
+    padding:8px 6px;
+    border: 1px solid grey;
+    background:#f7f8fd;
+    border-radius:10px ;
+}
+.homeImage{
+    width:80vw;
+    margin: 12px 0px
+}
+.itemImage{
+    width:13.5vw;
+    margin:6px 12px;
+
+}
+.priceStore{
+    width: 80vw ;
+    margin: 18px 0px;
+
+}
+.offerImage{
+    width: 16.5vw;
+    margin: 8px 17.5px
+}
+.pocket-friendly{
+    width:100vw;
+    height: 100px
+}
+.features{
+    width:13vw;
+    margin:7px 15px;
+}
+.oShopping{
+    color:#282C3F;
+    font:15px;
+
+}
